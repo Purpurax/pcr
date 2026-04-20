@@ -1,0 +1,12 @@
+starting blank at 25.5C room temperature with boosting 1 second heat and 0.1 seconds cooldown:
+about 60 sec to get to >50
+about 80 sec to get to >60
+about 100 sec to get to >70
+about 120 sec to get to >80
+about 140 sec to get to >90
+
+The overshoot needs to be accounted for. A rough estimate is:
+(target - 25) / 10  degrees C
+
+So to reach 100C from 25C, fully boost until 90C is reached and stop.
+To reach 50C from 25C, fully boost until 47.5C is reached and stop.
